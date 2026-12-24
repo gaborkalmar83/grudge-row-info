@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gaborkalmar83.github.io/grudge-row-info/sitemap.xml
